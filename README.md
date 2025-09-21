@@ -1,5 +1,6 @@
-# 💬 Chatbot Anh Lập Trình
+# Chatbot AG HOLDING
 
-Chương trình chatbot được tạo ra từ Anh Lập Trình (https://pyan.vn/)
+Chương trình chatbot được tạo ra từ lập trình AG Holding
+
 
 
